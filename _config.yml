@@ -29,16 +29,17 @@ github:
   username: Hoangnguyen3506 # change to your GitHub username
 
 twitter:
-  username: twitter_username # change to your Twitter username
+  username: danielng35 # change to your Twitter username
 
 social:
   # Change to your full name.
-  # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Nguyen Duy Hoan
-  fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
+  name: Nguyen Duy Hoang
+ 
   links:
     - https://www.linkedin.com/in/hoàng-nguyễn-duy-3aa3bb382/
-    - https://github.com/Hoangnguyen3506 # change to your GitHub homepage
+    - https://github.com/Hoangnguyen3506
+    - https://x.com/danielng35
+    # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
@@ -97,7 +98,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar:
+avatar: /assets/superman.jpg
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
